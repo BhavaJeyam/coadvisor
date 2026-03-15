@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500" fill="none">
+  <g>
+    <!-- Shield outline -->
+    <path d="M250 40 L400 115 V270 C400 370 250 450 250 450 C250 450 100 370 100 270 V115 Z" 
+          stroke="#1e293b" stroke-width="4" fill="none"/>
+    <!-- Inner shield -->
+    <path d="M250 80 L370 140 V260 C370 340 250 405 250 405 C250 405 130 340 130 260 V140 Z" 
+          stroke="#334155" stroke-width="2" fill="none"/>
+    <!-- AI text -->
+    <text x="250" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="#1e293b">AI</text>
+    <!-- Co-Advisor text -->
+    <text x="250" y="295" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#334155" letter-spacing="6">CO-ADVISOR</text>
+    <!-- Document lines -->
+    <line x1="185" y1="325" x2="315" y2="325" stroke="#475569" stroke-width="2"/>
+    <line x1="200" y1="345" x2="300" y2="345" stroke="#475569" stroke-width="1.5"/>
+    <line x1="215" y1="365" x2="285" y2="365" stroke="#475569" stroke-width="1"/>
+  </g>
+</svg>
